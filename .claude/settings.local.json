@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(python:*)",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/submit -H \"Content-Type: application/json\" -H \"X-MAC-Address: ec:e3:34:79:c5:d0\" -d \"{\"\"sensors\"\":[{\"\"address\"\":\"\"28-C9-98-72-40-24-B-DA\"\",\"\"temperature\"\":25.5,\"\"error\"\":null}]}\")",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/submit -H \"Content-Type: application/json\" -H \"X-MAC-Address: 38:18:2b:2f:37:70\" -d \"{\"\"sensors\"\":[{\"\"address\"\":\"\"28-86-8C-4C-9E-23-B-36\"\",\"\"temperature\"\":-15.2,\"\"error\"\":null},{\"\"address\"\":\"\"28-C4-51-F7-40-24-B-19\"\",\"\"temperature\"\":2.1,\"\"error\"\":null}]}\")",
+      "Bash(curl -X GET http://127.0.0.1:5000/login)",
+      "Bash(curl -X GET http://127.0.0.1:5000/ -L)",
+      "Bash(copy:*)",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/submit -H \"Content-Type: application/json\" -H \"X-MAC-Address: ec:e3:34:79:c5:d0\" -d \"{\"\"sensors\"\":[{\"\"address\"\":\"\"28-C9-98-72-40-24-0B-DA\"\",\"\"temperature\"\":25.5,\"\"error\"\":null}]}\")",
+      "Bash(flask update-user:*)",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/submit -H \"Content-Type: application/json\" -H \"X-MAC-Address: 38:18:2b:2f:37:70\" -d \"{\"\"sensors\"\":[{\"\"address\"\":\"\"28,86,8C,4C,9E,23,B,36\"\",\"\"temperature\"\":-15.2,\"\"error\"\":null},{\"\"address\"\":\"\"28-C4-51-F7-40-24-B-19\"\",\"\"temperature\"\":2.1,\"\"error\"\":null}]}\")",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/submit -H \"Content-Type: application/json\" -H \"X-MAC-Address: ec:e3:34:79:c5:d0\" -d \"{\"\"sensors\"\":[{\"\"address\"\":\"\"28C99872402400BDA\"\",\"\"temperature\"\":25.5,\"\"error\"\":null}]}\")",
+      "Bash(del monitoring.db)",
+      "Bash(flask clear-data:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
